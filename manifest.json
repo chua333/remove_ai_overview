@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "No AI Overview",
+  "description": "Removes Google AI Overview from search results",
+  "version": "1.0",
+  "permissions": [],
+  "content_scripts": [
+    {
+      "matches": ["*://www.google.com/search*"],
+      "js": ["content.js"],
+      "run_at": "document_start"
+    }
+  ],
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  }
+}
